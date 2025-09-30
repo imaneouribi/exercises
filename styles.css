@@ -1,0 +1,179 @@
+.buttons {
+    display: inline-block;
+    border-bottom: 3px solid lightgray;
+    padding-bottom: 20px;
+}
+.subscribe {
+    background-color: rgb(188, 0, 0);
+    color: white;
+    border: none;
+    height: 40px;
+    width: 100px;
+    border-radius: 5px;
+    transition: 0.5s;
+    margin-right: 10px;
+}
+.subscribe:hover {
+    background-color: rgb(188, 0, 0, 0.7);
+    cursor: pointer;
+}
+.subscribe:active {
+    background-color: rgb(188, 0, 0, 0.5);
+}
+.join {
+    background-color: white;
+    color: rgb(86, 124, 239);
+    border: solid 2px rgb(86, 124, 239);
+    height: 40px;
+    width: 70px;
+    border-radius: 5px;
+    transition: 0.5s;
+    margin-right: 10px;
+
+}
+.join:hover {
+    background-color: rgb(86, 124, 239);
+    color: white;
+    cursor: pointer;
+}
+.join:active {
+    font-weight:  bold;
+    font-size: medium;
+}
+.tweet {
+    background-color: rgb(0, 157, 255);
+    color: white;
+    height: 40px;
+    width: 90px;
+    border: none;
+    border-radius: 20px;
+    transition: 0.5s;
+    
+}
+.tweet:hover {
+    background-color: rgb(0, 157, 255);
+    box-shadow: 0px 5px 10px rgb(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+.tweet:active {
+    box-shadow: none;
+    transform: translateY(1px);
+}
+    /* end of buttons section */
+                                /* start of youtube video */
+.youtube {
+    width: 300px;
+    font-family: Arial;
+}
+.title {
+    font-family: Arial;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 24px;
+    margin-bottom: 0;
+}    
+.stat {
+    color: rgb(76, 76, 76);
+    font-size: 16px;
+    margin-top: 7px; 
+} 
+.author {
+    color: rgb(76, 76, 76);
+    font-size: 16px;
+}
+.description {
+    color: rgb(76, 76, 76);
+    font-size: 15px;
+}
+    /* end of youtube video */
+                                /* start of shop section */
+.shop {
+    background-color: rgb(202, 45, 45);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+}
+.shop a {
+    text-decoration: none;
+    color: inherit;
+    margin-left: 5px;
+}
+.shop a :hover {
+    text-decoration: underline;
+}
+    /* end of shop section */
+                            /* exercises */
+.course {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+    width: 450px;
+    margin: 30px;
+}
+.course strong{
+    font-size: 26px;
+    margin-bottom: 0;
+}
+.course .pro {
+    margin-top: 2px;
+    color: rgb(104, 104, 104);
+}
+.course button {
+    background-color: rgb(25, 120, 25);
+    color: white;
+    border: none;
+    font-size: 21px;
+    padding: 10px 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+.course button:hover {
+    background-color: rgb(25, 120, 25, 0.7);
+}
+.course button:active {
+    background-color: rgb(25, 120, 25, 0.5);
+}
+.deals {
+    font-family: Arial;
+    text-align: center;
+    border-top: solid 3px lightgray;
+    border-bottom: solid 3px lightgray;
+}
+.deals h2 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+.deals p {
+    color: red;
+    font-style: italic;
+    font-size: 20px;
+    margin-top: 3px;
+}
+.stock {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(106, 106, 106);
+    font-size: 22px;
+    line-height: 10px;
+    margin: 40px 0;
+}
+.stock .price {
+    color: black;
+    font-size: 45px;
+}
+.stock .trend {
+    color: green;
+    font-size: 22px;
+}
+.stock .loss {
+    color: red;
+    font-size: 22px;
+}
+.end {
+    text-align: center;
+    font-size: 50px;
+}
+    /* end of exercises */
