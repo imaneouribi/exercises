@@ -103,6 +103,9 @@
 .shop a :hover {
     text-decoration: underline;
 }
+.shop a :active {
+    font-weight: bold;
+}
     /* end of shop section */
                             /* exercises */
 .course {
